@@ -1,0 +1,168 @@
+html,
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scrollbar-gutter: stable;
+}
+
+ul,
+ol,
+li {
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+:where(button, input, select, textarea) {
+  font: inherit;
+  color: inherit;
+}
+
+body {
+  font-family:
+    "Noto Sans SC", "Source Han Sans SC", "PingFang SC",
+    "Microsoft YaHei", "Microsoft YaHei UI",
+    "Segoe UI", Roboto, "Helvetica Neue", Arial,
+    system-ui, -apple-system, sans-serif;
+  font-synthesis: none;
+  font-size: var(--fz-md);
+  line-height: 1.5;
+  color: var(--color-fg);
+  background: var(--color-bg);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1 {
+  font-size: var(--fz-4xl);
+  /* 28px，大标题 */
+  font-weight: var(--fw-bold);
+  color: var(--color-fg);
+  margin: var(--sp-6) 0 var(--sp-4);
+}
+
+h2 {
+  font-size: var(--fz-3xl);
+  /* 24px，次级标题 */
+  font-weight: var(--fw-semibold);
+  color: var(--color-fg);
+  margin: var(--sp-5) 0 var(--sp-3);
+}
+
+h3 {
+  font-size: var(--fz-xl);
+  /* 20px，小标题 */
+  font-weight: var(--fw-medium);
+  color: var(--color-fg);
+  margin: var(--sp-4) 0 var(--sp-2);
+}
+
+p {
+  font-size: var(--fz-md);
+  /* 16px，正文 */
+  line-height: 1.8;
+  font-weight: var(--fw-normal);
+  color: var(--color-fg);
+}
+
+strong {
+  font-size: var(--fz-md);
+  /* 和正文一致 */
+  font-weight: var(--fw-semibold);
+  color: var(--color-fg);
+}
+
+
+
+::selection {
+  background: color-mix(in srgb, var(--color-brand) 25%, transparent);
+}
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.main {
+  flex: 1;
+}
+
+.container {
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--container-padding-x);
+  padding-right: var(--container-padding-x);
+}
+
+.page-container {
+  width: 1100px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+:where(body, [data-bg])[data-bg="base"] {
+  background: var(--color-bg);
+}
+
+:where(body, [data-bg])[data-bg="subtle"] {
+  background: var(--color-bg-subtle);
+}
+
+:where(body, [data-bg])[data-bg="surface"] {
+  background: var(--color-surface);
+}
+
+:where(body, [data-bg])[data-bg="surface2"] {
+  background: var(--color-surface-2);
+}
+
+@media (min-width: 768px) {
+  .container {
+    width: var(--container-sm);
+  }
+}
+
+@media (min-width: 992px) {
+  .container {
+    width: var(--container-md);
+  }
+}
+
+@media (min-width: 1200px) {
+  .container {
+    width: var(--container-lg);
+  }
+}
+
+@media (min-width: 1600px) {
+  .container {
+    width: var(--container-xl);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

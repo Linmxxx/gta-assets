@@ -1,0 +1,43 @@
+{
+  "name": "@greentourasia/assets",
+  "version": "1.0.0",
+  "description": "Greentourasia 内部静态资源包",
+  "private": false,
+  "type": "module",
+  "exports": {
+    "./style.css": "./src/style/index.css",
+    "./style/base.css": "./src/style/base/base.css",
+    "./style/core.css": "./src/style/base/core.css",
+    "./style/btn.css": "./src/style/utils/btn.css",
+    "./style/hover.css": "./src/style/utils/hover.css",
+    "./style/icon.css": "./src/style/utils/icon.css",
+    "./style/label.css": "./src/style/utils/label.css",
+    "./icons/*": "./src/icons/*",
+    "./images/*": "./src/images/*",
+    "./json/*": "./src/json/*",
+    "./e164": "./src/json/e164.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src/icons/",
+    "src/images/",
+    "src/json/",
+    "src/style/",
+    "README.md",
+    "GIT_GUIDELINE.md",
+    "LICENSE"
+  ],
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "scripts": {
+    "build": "echo \"[@greentourasia/assets] static package, no build step\"",
+    "clean": "echo \"[@greentourasia/assets] nothing to clean\"",
+    "dev": "npm run build"
+  },
+  "license": "UNLICENSED",
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com",
+    "access": "restricted"
+  }
+}

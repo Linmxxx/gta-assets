@@ -1,0 +1,218 @@
+[
+  {
+    "key": "common-tools",
+    "title": "通用图标",
+    "items": [
+      {
+        "class": "gta-icon-library",
+        "name": "素材图库"
+      },
+      {
+        "class": "gta-icon-image",
+        "name": "插入图片"
+      },
+      {
+        "class": "gta-icon-heading",
+        "name": "分段标题"
+      },
+      {
+        "class": "gta-icon-divider",
+        "name": "插入分隔"
+      },
+      {
+        "class": "gta-icon-draft",
+        "name": "保存草稿"
+      },
+      {
+        "class": "gta-icon-back",
+        "name": "返回列表"
+      },
+      {
+        "class": "gta-icon-edit",
+        "name": "编辑按钮"
+      },
+      {
+        "class": "gta-icon-user-circle",
+        "name": "用户头像"
+      },
+      {
+        "class": "gta-icon-chev",
+        "name": "箭头图标"
+      },
+      {
+        "class": "gta-icon-compass",
+        "name": "罗盘勋章"
+      },
+      {
+        "class": "gta-icon-delete",
+        "name": "删除图标"
+      },
+      {
+        "class": "gta-icon-edit-2",
+        "name": "编辑图标"
+      },
+      {
+        "class": "gta-icon-camera",
+        "name": "相机拍照"
+      },
+      {
+        "class": "gta-icon-phone",
+        "name": "手机"
+      },
+      {
+        "class": "gta-icon-facebook",
+        "name": "Facebook"
+      },
+      {
+        "class": "gta-icon-google",
+        "name": "Google"
+      },
+      {
+        "class": "gta-icon-mail",
+        "name": "邮箱"
+      },
+      {
+        "class": "gta-icon-other",
+        "name": "其他"
+      },
+      {
+        "class": "gta-icon-cover",
+        "name": "封面"
+      },
+      {
+        "class": "gta-icon-left-aligned",
+        "name": "左对齐"
+      },
+      {
+        "class": "gta-icon-right-aligned",
+        "name": "右对齐"
+      },
+      {
+        "class": "gta-icon-center",
+        "name": "居中"
+      },
+      {
+        "class": "gta-icon-under-line",
+        "name": "下划线"
+      },
+      {
+        "class": "gta-icon-font-color",
+        "name": "字体颜色"
+      },
+      {
+        "class": "gta-icon-twitter",
+        "name": "推特"
+      },
+      {
+        "class": "gta-icon-wechat",
+        "name": "微信"
+      },
+      {
+        "class": "gta-icon-line",
+        "name": "line"
+      },
+      {
+        "class": "gta-icon-add",
+        "name": "添加"
+      },
+      {
+        "class": "gta-icon-minus",
+        "name": "减号"
+      },
+      {
+        "class": "gta-icon-lock",
+        "name": "lock"
+      },
+      {
+        "class": "gta-icon-calendar",
+        "name": "calendar"
+      },
+      {
+        "class": "gta-icon-hotel",
+        "name": "hotel"
+      },
+      {
+        "class": "gta-icon-eat",
+        "name": "eat"
+      },
+      {
+        "class": "gta-icon-filter",
+        "name": "filter"
+      },
+      {
+        "class": "gta-icon-close",
+        "name": "close"
+      }
+    ]
+  },
+  {
+    "key": "menu-manage",
+    "title": "菜单图标",
+    "items": [
+      {
+        "class": "gta-icon-article",
+        "name": "文章管理"
+      },
+      {
+        "class": "gta-icon-video",
+        "name": "我的视频"
+      },
+      {
+        "class": "gta-icon-favorite",
+        "name": "我的收藏"
+      },
+      {
+        "class": "gta-icon-user",
+        "name": "用户管理"
+      },
+      {
+        "class": "gta-icon-user-menu",
+        "name": "用户菜单"
+      },
+      {
+        "class": "gta-icon-role",
+        "name": "角色管理"
+      },
+      {
+        "class": "gta-icon-site-menu",
+        "name": "网站菜单"
+      },
+      {
+        "class": "gta-icon-province",
+        "name": "省份管理"
+      },
+      {
+        "class": "gta-icon-city",
+        "name": "城市管理"
+      },
+      {
+        "class": "gta-icon-scenic",
+        "name": "景区管理"
+      },
+      {
+        "class": "gta-icon-login",
+        "name": "登录方式"
+      },
+      {
+        "class": "gta-icon-settings",
+        "name": "账户设置"
+      },
+      {
+        "class": "gta-icon-menu",
+        "name": "菜单管理"
+      },
+      {
+        "class": "gta-icon-address",
+        "name": "地址管理"
+      },
+      {
+        "class": "gta-icon-travel",
+        "name": "旅行信息"
+      },
+      {
+        "class": "gta-icon-review",
+        "name": "我的评价"
+      }
+    ]
+  }
+]

@@ -1,0 +1,313 @@
+.gta-icon {
+  --icon-url: none;
+  display: inline-block;
+  flex: 0 0 auto;
+  width: 1em;
+  height: 1em;
+  line-height: 1;
+  vertical-align: -0.125em;
+  color: inherit;
+  background-color: currentColor;
+  -webkit-mask-image: var(--icon-url);
+  mask-image: var(--icon-url);
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+  -webkit-mask-size: contain;
+  mask-size: contain;
+
+  transition: color .2s ease, transform .2s ease, opacity .2s ease;
+}
+
+.gta-icon[data-size="sm"] {
+  width: var(--icon-wrap-sm);
+  height: var(--icon-wrap-sm);
+}
+
+.gta-icon[data-size="md"] {
+  width: var(--icon-wrap-md);
+  height: var(--icon-wrap-md);
+}
+
+.gta-icon[data-size="lg"] {
+  width: var(--icon-wrap-lg);
+  height: var(--icon-wrap-lg);
+}
+
+.gta-icon[data-size="custom"] {
+  width: var(--gta-icon-size);
+  height: var(--gta-icon-size);
+}
+
+.gta-icon[data-rotate="90"] {
+  transform: rotate(90deg);
+}
+
+.gta-icon[data-rotate="180"] {
+  transform: rotate(180deg);
+}
+
+.gta-icon[data-rotate="270"] {
+  transform: rotate(270deg);
+}
+
+.gta-icon[data-flip="x"] {
+  transform: scaleX(-1);
+}
+
+.gta-icon[data-flip="y"] {
+  transform: scaleY(-1);
+}
+
+.gta-icon--spin {
+  animation: gta-icon-spin 1s linear infinite;
+}
+
+@keyframes gta-icon-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.gta-icon--muted {
+  color: var(--icon-color);
+}
+
+.gta-icon--brand {
+  color: var(--color-brand);
+}
+
+.gta-icon--danger {
+  color: var(--color-danger);
+}
+
+.gta-icon--warning {
+  color: var(--color-warning);
+}
+
+.gta-icon--success {
+  color: var(--color-success);
+}
+
+.gta-icon--info {
+  color: var(--color-info);
+}
+
+.gta-icon--color {
+  color: initial;
+  background-color: transparent;
+  -webkit-mask-image: none;
+  mask-image: none;
+
+  /* 用资源本色渲染 */
+  background-image: var(--icon-url);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+}
+
+/* 基础工具栏 */
+.gta-icon-library {
+  --icon-url: url('../../icons/library.svg');
+}
+
+.gta-icon-image {
+  --icon-url: url('../../icons/image.svg');
+}
+
+.gta-icon-heading {
+  --icon-url: url('../../icons/heading.svg');
+}
+
+.gta-icon-divider {
+  --icon-url: url('../../icons/divider.svg');
+}
+
+.gta-icon-draft {
+  --icon-url: url('../../icons/draft.svg');
+}
+
+.gta-icon-back {
+  --icon-url: url('../../icons/back.svg');
+}
+
+.gta-icon-edit {
+  --icon-url: url('../../icons/edit.svg');
+}
+
+.gta-icon-chev {
+  --icon-url: url('../../icons/chev.svg');
+}
+
+.gta-icon-compass {
+  --icon-url: url('../../icons/compass.svg');
+}
+
+.gta-icon-user-circle {
+  --icon-url: url('../../icons/user-circle.svg');
+}
+
+.gta-icon-phone {
+  --icon-url: url('../../icons/phon.svg');
+}
+
+.gta-icon-facebook {
+  --icon-url: url('../../icons/facebook.svg');
+}
+
+.gta-icon-google {
+  --icon-url: url('../../icons/google.svg');
+}
+
+.gta-icon-mail {
+  --icon-url: url('../../icons/emil.svg');
+}
+
+.gta-icon-delete {
+  --icon-url: url('../../icons/delete.svg');
+}
+
+.gta-icon-edit-2 {
+  --icon-url: url('../../icons/edit-2.svg');
+}
+
+.gta-icon-other {
+  --icon-url: url('../../icons/other.svg');
+}
+
+.gta-icon-cover {
+  --icon-url: url('../../icons/cover.svg');
+}
+
+.gta-icon-left-aligned {
+  --icon-url: url('../../icons/left-aligned.svg');
+}
+
+.gta-icon-right-aligned {
+  --icon-url: url('../../icons/right-aligned.svg');
+}
+
+.gta-icon-center {
+  --icon-url: url('../../icons/center.svg');
+}
+
+.gta-icon-under-line {
+  --icon-url: url('../../icons/under-line.svg');
+}
+
+.gta-icon-font-color {
+  --icon-url: url('../../icons/font-color.svg');
+}
+
+.gta-icon-twitter {
+  --icon-url: url('../../icons/twitter.svg');
+}
+
+.gta-icon-wechat {
+  --icon-url: url('../../icons/wechat.svg');
+}
+
+.gta-icon-line {
+  --icon-url: url('../../icons/line.svg');
+}
+
+.gta-icon-add {
+  --icon-url: url('../../icons/add.svg');
+}
+
+.gta-icon-minus {
+  --icon-url: url('../../icons/minus.svg');
+}
+
+.gta-icon-lock {
+  --icon-url: url('../../icons/lock.svg');
+}
+
+.gta-icon-calendar {
+  --icon-url: url('../../icons/calendar.svg');
+}
+
+.gta-icon-eat {
+  --icon-url: url('../../icons/eat.svg');
+}
+
+.gta-icon-hotel {
+  --icon-url: url('../../icons/hotel.svg');
+}
+
+.gta-icon-filter {
+  --icon-url: url('../../icons/filter.svg');
+}
+
+.gta-icon-close {
+  --icon-url: url('../../icons/close.svg');
+}
+
+.gta-icon-article {
+  --icon-url: url('../../icons/article.svg');
+}
+
+.gta-icon-video {
+  --icon-url: url('../../icons/video.svg');
+}
+
+.gta-icon-favorite {
+  --icon-url: url('../../icons/favorite.svg');
+}
+
+.gta-icon-user {
+  --icon-url: url('../../icons/user.svg');
+}
+
+.gta-icon-user-menu {
+  --icon-url: url('../../icons/user-menu.svg');
+}
+
+.gta-icon-role {
+  --icon-url: url('../../icons/role.svg');
+}
+
+.gta-icon-site-menu {
+  --icon-url: url('../../icons/site-menu.svg');
+}
+
+.gta-icon-province {
+  --icon-url: url('../../icons/province.svg');
+}
+
+.gta-icon-city {
+  --icon-url: url('../../icons/city.svg');
+}
+
+.gta-icon-scenic {
+  --icon-url: url('../../icons/scenic.svg');
+}
+
+.gta-icon-login {
+  --icon-url: url('../../icons/login.svg');
+}
+
+.gta-icon-settings {
+  --icon-url: url('../../icons/settings.svg');
+}
+
+.gta-icon-menu {
+  --icon-url: url('../../icons/menu.svg');
+}
+
+.gta-icon-address {
+  --icon-url: url('../../icons/address.svg');
+}
+
+.gta-icon-travel {
+  --icon-url: url('../../icons/travel.svg');
+}
+
+.gta-icon-review {
+  --icon-url: url('../../icons/review.svg');
+}
+
+.gta-icon-camera {
+  --icon-url: url('../../icons/camera.svg');
+}

@@ -1,0 +1,29 @@
+.gta-hover-mask {
+    position: relative;
+    overflow: hidden;
+    transition: border-color .15s ease, background-color .15s ease;
+    --u-mask-bg: rgba(0, 0, 0, .04);
+    --u-mask-opacity: 1;
+    --u-mask-radius: inherit;
+    --u-mask-timing: .15s ease;
+}
+
+.gta-hover-mask::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: var(--u-mask-radius);
+    background: var(--u-mask-bg);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity var(--u-mask-timing);
+}
+
+.gta-hover-mask:hover::after {
+    opacity: var(--u-mask-opacity);
+}
+
+.gta-hover-mask:focus-visible::after,
+.gta-hover-mask:focus-within::after {
+    opacity: var(--u-mask-opacity);
+}

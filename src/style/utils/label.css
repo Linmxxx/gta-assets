@@ -1,0 +1,28 @@
+.gta-label {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--sp-2);
+    font-size: var(--fz-sm);
+    line-height: 1.4;
+    color: var(--color-fg);
+    font-weight: var(--fw-medium);
+}
+
+.gta-label--muted {
+    color: var(--color-fg-muted);
+}
+
+.gta-label--error {
+    color: var(--color-danger);
+}
+
+.gta-label--disabled {
+    color: var(--color-fg-muted);
+    opacity: .7;
+}
+
+.gta-label--required {
+    color: var(--color-danger);
+    font-weight: 600;
+    margin-left: 2px;
+}

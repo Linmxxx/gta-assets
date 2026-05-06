@@ -1,0 +1,107 @@
+:root {
+  /* 字体粗细 */
+  --fw-thin: 100;
+  --fw-extralight: 200;
+  --fw-light: 300;
+  --fw-normal: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+  --fw-extrabold: 800;
+  --fw-black: 900;
+
+  --fz-xs: 12px;
+  --fz-sm: 14px;
+  --fz-md: 16px;
+  --fz-lg: 18px;
+  --fz-xl: 20px;
+  --fz-2xl: 22px;
+  --fz-3xl: 24px;
+  --fz-4xl: 28px;
+  --fz-5xl: 32px;
+
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 20px;
+  --sp-6: 24px;
+  --sp-8: 32px;
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --shadow-sm: 0 2px 6px rgba(0, 0, 0, .06);
+  --shadow-md: 0 6px 16px rgba(0, 0, 0, .10);
+  --control-h-sm: 28px;
+  --control-h-md: 36px;
+  --control-h-lg: 44px;
+  --control-px: 12px;
+  --icon-wrap-sm: 24px;
+  --icon-wrap-md: 28px;
+  --icon-wrap-lg: 32px;
+  --icon-size-sm: 16px;
+  --icon-size-md: 20px;
+  --icon-size-lg: 24px;
+  --bp-sm: 768px;
+  --bp-md: 992px;
+  --bp-lg: 1200px;
+  --bp-xl: 1600px;
+  --container-sm: 750px;
+  --container-md: 970px;
+  --container-lg: 1170px;
+  --container-xl: 1300px;
+  --container-padding-x: 16px;
+
+  --color-fg: #212121;
+  --color-fg-muted: #6b7280;
+
+  --color-bg: #F9FAFB;
+  --color-bg-subtle: #F6F8FA;
+  --color-surface: #FFFFFF;
+  --color-surface-2: #F3F4F6;
+
+  --color-border: rgba(0, 0, 0, .08);
+  --color-brand: #2fb26a;
+  --color-brand-contrast: #ffffff;
+  --brand-50: #ecfdf3;
+  --brand-100: #d1fadf;
+  --brand-200: #bbf7d0;
+  --brand-300: #86efac;
+  --brand-400: #4ade80;
+  --brand-500: #2fb26a;
+  --brand-600: #22a55b;
+  --brand-700: #1c8a4d;
+  --brand-800: #166f40;
+  --brand-900: #115533;
+  --color-success: #16a34a;
+  --color-warning: #f59e0b;
+  --color-danger: #ef4444;
+  --color-info: #3b82f6;
+  --icon-color: #6B7280;
+}
+
+
+
+/**暗黑模式**/
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --color-fg: #e5e7eb;
+  --color-fg-muted: #9ca3af;
+  --color-bg: #0f1215;
+  --color-surface: #14181c;
+  --color-surface-2: #0f1215;
+  --color-border: rgba(255, 255, 255, .10);
+  --brand-50: #052a1a;
+  --brand-100: #063822;
+  --brand-200: #084e2d;
+  --brand-300: #0c6137;
+  --brand-400: #117d46;
+  --brand-500: #2fb26a;
+  --brand-600: #45c178;
+  --brand-700: #63d28c;
+  --brand-800: #8be4a7;
+  --brand-900: #c1f5cd;
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, .35);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, .45);
+}

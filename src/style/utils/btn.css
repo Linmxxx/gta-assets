@@ -1,0 +1,160 @@
+.gta-btn {
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-2);
+
+  height: var(--control-h-md);
+  padding: 0 var(--control-px);
+  font-size: var(--fz-sm);
+  font-weight: 500;
+  line-height: 1;
+  white-space: nowrap;
+
+  border: var(--btn-border-w, 0) solid var(--btn-border, transparent);
+  background: var(--btn-bg, transparent);
+  color: #fff;
+  border-radius: var(--radius-sm);
+  outline: none;
+  cursor: pointer;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+
+  transition:
+    background-color .2s ease,
+    color .2s ease,
+    border-color .2s ease,
+    box-shadow .2s ease;
+}
+
+.gta-btn:hover {
+  background: var(--btn-bg-hover, var(--btn-bg));
+  border-color: var(--btn-border-hover, var(--btn-border));
+  color: var(--btn-fg-hover, var(--btn-fg));
+}
+
+.gta-btn:active {
+  background: var(--btn-bg-active, var(--btn-bg-hover, var(--btn-bg)));
+  border-color: var(--btn-border-active, var(--btn-border-hover, var(--btn-border)));
+  color: var(--btn-fg-active, var(--btn-fg-hover, var(--btn-fg)));
+}
+
+.gta-btn:focus-visible {
+  box-shadow: 0 0 0 2px #fff,
+    0 0 0 4px color-mix(in srgb, var(--color-brand) 65%, #fff 35%);
+}
+
+.gta-btn:disabled,
+.gta-btn[aria-disabled="true"] {
+  cursor: not-allowed;
+  opacity: .6;
+  pointer-events: none;
+  color: var(--color-fg-muted);
+  border-color: var(--color-border);
+  box-shadow: none;
+}
+
+/* ========== 尺寸修饰符 ========== */
+.gta-btn--sm {
+  height: var(--control-h-sm);
+  font-size: var(--fz-sm);
+}
+
+.gta-btn--lg {
+  height: var(--control-h-lg);
+  font-size: var(--fz-lg);
+}
+
+.gta-btn--block {
+  display: flex;
+  width: 100%;
+}
+
+.gta-btn--pill {
+  border-radius: 999px;
+}
+
+.gta-btn--square {
+  width: var(--control-h-md);
+  padding: 0;
+}
+
+
+/* 主按钮 */
+.gta-btn--primary {
+  --btn-bg: var(--color-brand);
+  --btn-fg: var(--color-brand-contrast);
+  --btn-border-w: 0;
+  --btn-bg-hover: color-mix(in srgb, var(--color-brand) 90%, black 10%);
+  --btn-bg-active: color-mix(in srgb, var(--color-brand) 80%, black 20%);
+}
+
+/* 次按钮（灰底） */
+.gta-btn--secondary {
+  --btn-bg: var(--color-surface-2);
+  --btn-fg: var(--color-fg);
+  --btn-border-w: 0;
+  --btn-bg-hover: color-mix(in srgb, var(--color-surface-2) 90%, black 10%);
+  --btn-bg-active: color-mix(in srgb, var(--color-surface-2) 80%, black 20%);
+}
+
+/* 文本按钮（透明背景） */
+.gta-btn--text {
+  --btn-bg: transparent;
+  --btn-fg: var(--color-brand);
+  --btn-border-w: 0;
+  --btn-bg-hover: var(--color-surface-2);
+  --btn-bg-active: var(--color-surface-2);
+}
+
+/* 危险按钮 */
+.gta-btn--danger {
+  --btn-bg: var(--color-danger);
+  --btn-fg: #fff;
+  --btn-border-w: 0;
+  --btn-bg-hover: color-mix(in srgb, var(--color-danger) 90%, black 10%);
+  --btn-bg-active: color-mix(in srgb, var(--color-danger) 80%, black 20%);
+}
+
+/* 图标按钮（左图标、右文案） */
+.gta-btn--icon {
+  justify-content: flex-start;
+  gap: var(--sp-3);
+  padding: 0 var(--sp-4);
+  --btn-border-w: 1px;
+  --btn-border: var(--color-border);
+  --btn-bg: var(--color-surface);
+  --btn-fg: var(--color-fg);
+  --btn-bg-hover: var(--color-surface-2);
+  --btn-bg-active: var(--color-surface-2);
+}
+
+.gta-btn--icon .gta-icon[data-size="custom"] {
+  width: var(--gta-icon-size, 20px);
+  height: var(--gta-icon-size, 20px);
+}
+
+/* 标签 */
+.gta-btn--tag {
+  height: auto;
+  padding: 6px 12px;
+  border-radius: 10px;
+
+  --btn-border-w: 1px;
+  --btn-border: var(--color-border, #d1d5db);
+  --btn-bg: #fff;
+  --btn-fg: var(--color-fg, #1f2329);
+  --btn-bg-hover: var(--color-surface-2, #f5f5f5);
+  --btn-border-hover: color-mix(in srgb, var(--color-border, #d1d5db) 80%, black 20%);
+}
+
+/* 标签“选中态”两种写法都支持 */
+.gta-btn--tag.is-active,
+.gta-btn--tag[aria-pressed="true"] {
+  --btn-border: var(--color-brand, #ff8a00);
+  --btn-fg: var(--color-brand, #ff8a00);
+  --btn-bg: var(--brand-50, #fff7ef);
+  --btn-bg-hover: color-mix(in srgb, var(--brand-50, #fff7ef) 90%, black 10%);
+  --btn-bg-active: color-mix(in srgb, var(--brand-50, #fff7ef) 80%, black 20%);
+}

@@ -1,0 +1,313 @@
+[
+  {
+    "country": "China",
+    "chineseName": "中国内地",
+    "code": "+86",
+    "iso2": "CN",
+    "common": true
+  },
+  {
+    "country": "Hong Kong",
+    "chineseName": "中国香港",
+    "code": "+852",
+    "iso2": "HK",
+    "common": true
+  },
+  {
+    "country": "Singapore",
+    "chineseName": "新加坡",
+    "code": "+65",
+    "iso2": "SG",
+    "common": true
+  },
+  {
+    "country": "Malaysia",
+    "chineseName": "马来西亚",
+    "code": "+60",
+    "iso2": "MY",
+    "common": true
+  },
+  {
+    "country": "South Korea",
+    "chineseName": "韩国",
+    "code": "+82",
+    "iso2": "KR",
+    "common": true
+  },
+  {
+    "country": "United States",
+    "chineseName": "美国",
+    "code": "+1",
+    "iso2": "US",
+    "common": true
+  },
+  {
+    "country": "Canada",
+    "chineseName": "加拿大",
+    "code": "+1",
+    "iso2": "CA",
+    "common": true
+  },
+  {
+    "country": "Australia",
+    "chineseName": "澳大利亚",
+    "code": "+61",
+    "iso2": "AU",
+    "common": true
+  },
+  {
+    "country": "Thailand",
+    "chineseName": "泰国",
+    "code": "+66",
+    "iso2": "TH",
+    "common": true
+  },
+  {
+    "country": "New Zealand",
+    "chineseName": "新西兰",
+    "code": "+64",
+    "iso2": "NZ",
+    "common": true
+  },
+  {
+    "country": "United Kingdom",
+    "chineseName": "英国",
+    "code": "+44",
+    "iso2": "GB"
+  },
+  {
+    "country": "Germany",
+    "chineseName": "德国",
+    "code": "+49",
+    "iso2": "DE"
+  },
+  {
+    "country": "France",
+    "chineseName": "法国",
+    "code": "+33",
+    "iso2": "FR"
+  },
+  {
+    "country": "Italy",
+    "chineseName": "意大利",
+    "code": "+39",
+    "iso2": "IT"
+  },
+  {
+    "country": "Spain",
+    "chineseName": "西班牙",
+    "code": "+34",
+    "iso2": "ES"
+  },
+  {
+    "country": "Japan",
+    "chineseName": "日本",
+    "code": "+81",
+    "iso2": "JP"
+  },
+  {
+    "country": "Macau",
+    "chineseName": "中国澳门",
+    "code": "+853",
+    "iso2": "MO"
+  },
+  {
+    "country": "Switzerland",
+    "chineseName": "瑞士",
+    "code": "+41",
+    "iso2": "CH"
+  },
+  {
+    "country": "Sweden",
+    "chineseName": "瑞典",
+    "code": "+46",
+    "iso2": "SE"
+  },
+  {
+    "country": "Norway",
+    "chineseName": "挪威",
+    "code": "+47",
+    "iso2": "NO"
+  },
+  {
+    "country": "Finland",
+    "chineseName": "芬兰",
+    "code": "+358",
+    "iso2": "FI"
+  },
+  {
+    "country": "Denmark",
+    "chineseName": "丹麦",
+    "code": "+45",
+    "iso2": "DK"
+  },
+  {
+    "country": "Netherlands",
+    "chineseName": "荷兰",
+    "code": "+31",
+    "iso2": "NL"
+  },
+  {
+    "country": "Belgium",
+    "chineseName": "比利时",
+    "code": "+32",
+    "iso2": "BE"
+  },
+  {
+    "country": "Austria",
+    "chineseName": "奥地利",
+    "code": "+43",
+    "iso2": "AT"
+  },
+  {
+    "country": "Ireland",
+    "chineseName": "爱尔兰",
+    "code": "+353",
+    "iso2": "IE"
+  },
+  {
+    "country": "Luxembourg",
+    "chineseName": "卢森堡",
+    "code": "+352",
+    "iso2": "LU"
+  },
+  {
+    "country": "Iceland",
+    "chineseName": "冰岛",
+    "code": "+354",
+    "iso2": "IS"
+  },
+  {
+    "country": "Israel",
+    "chineseName": "以色列",
+    "code": "+972",
+    "iso2": "IL"
+  },
+  {
+    "country": "United Arab Emirates",
+    "chineseName": "阿联酋",
+    "code": "+971",
+    "iso2": "AE"
+  },
+  {
+    "country": "Qatar",
+    "chineseName": "卡塔尔",
+    "code": "+974",
+    "iso2": "QA"
+  },
+  {
+    "country": "Saudi Arabia",
+    "chineseName": "沙特阿拉伯",
+    "code": "+966",
+    "iso2": "SA"
+  },
+  {
+    "country": "Kuwait",
+    "chineseName": "科威特",
+    "code": "+965",
+    "iso2": "KW"
+  },
+  {
+    "country": "Brunei",
+    "chineseName": "文莱",
+    "code": "+673",
+    "iso2": "BN"
+  },
+  {
+    "country": "Czech Republic",
+    "chineseName": "捷克",
+    "code": "+420",
+    "iso2": "CZ"
+  },
+  {
+    "country": "Poland",
+    "chineseName": "波兰",
+    "code": "+48",
+    "iso2": "PL"
+  },
+  {
+    "country": "Slovenia",
+    "chineseName": "斯洛文尼亚",
+    "code": "+386",
+    "iso2": "SI"
+  },
+  {
+    "country": "Slovakia",
+    "chineseName": "斯洛伐克",
+    "code": "+421",
+    "iso2": "SK"
+  },
+  {
+    "country": "Estonia",
+    "chineseName": "爱沙尼亚",
+    "code": "+372",
+    "iso2": "EE"
+  },
+  {
+    "country": "Lithuania",
+    "chineseName": "立陶宛",
+    "code": "+370",
+    "iso2": "LT"
+  },
+  {
+    "country": "Latvia",
+    "chineseName": "拉脱维亚",
+    "code": "+371",
+    "iso2": "LV"
+  },
+  {
+    "country": "Malta",
+    "chineseName": "马耳他",
+    "code": "+356",
+    "iso2": "MT"
+  },
+  {
+    "country": "Cyprus",
+    "chineseName": "塞浦路斯",
+    "code": "+357",
+    "iso2": "CY"
+  },
+  {
+    "country": "Portugal",
+    "chineseName": "葡萄牙",
+    "code": "+351",
+    "iso2": "PT"
+  },
+  {
+    "country": "Greece",
+    "chineseName": "希腊",
+    "code": "+30",
+    "iso2": "GR"
+  },
+  {
+    "country": "Hungary",
+    "chineseName": "匈牙利",
+    "code": "+36",
+    "iso2": "HU"
+  },
+  {
+    "country": "Chile",
+    "chineseName": "智利",
+    "code": "+56",
+    "iso2": "CL"
+  },
+  {
+    "country": "Argentina",
+    "chineseName": "阿根廷",
+    "code": "+54",
+    "iso2": "AR"
+  },
+  {
+    "country": "Turkey",
+    "chineseName": "土耳其",
+    "code": "+90",
+    "iso2": "TR"
+  },
+  {
+    "country": "Taiwan",
+    "chineseName": "中国台湾",
+    "code": "+886",
+    "iso2": "TW"
+  }
+  
+]
