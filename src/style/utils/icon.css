@@ -311,3 +311,111 @@
 .gta-icon-camera {
   --icon-url: url('../../icons/camera.svg');
 }
+
+.gta-icon-warn {
+  --icon-url: url('../../icons/warn.svg');
+}
+
+.gta-icon-disable {
+  --icon-url: url('../../icons/disable.svg');
+}
+
+.gta-icon-currency {
+  --icon-url: url('../../icons/currency.svg');
+}
+
+.gta-icon-left-zuo {
+  --icon-url: url('../../icons/left-zuo.svg');
+}
+
+.gta-icon-right-you {
+  --icon-url: url('../../icons/right-you.svg');
+}
+
+.gta-icon-xiaojiantou {
+  --icon-url: url('../../icons/xiaojiantou.svg');
+}
+
+.gta-icon-fangda {
+  --icon-url: url('../../icons/fangda.svg');
+}
+
+.gta-icon-manyi {
+  --icon-url: url('../../icons/manyi.svg');
+}
+
+.gta-icon-backtotop {
+  --icon-url: url('../../icons/backtotop.svg');
+}
+
+.gta-icon-home {
+  --icon-url: url('../../icons/home.svg');
+}
+
+.gta-icon-search-web {
+  --icon-url: url('../../icons/gta-search-web.svg');
+}
+
+.gta-icon-ps-lock {
+  --icon-url: url('../../icons/ps-lock-icon.svg');
+}
+
+.gta-icon-ps-status {
+  --icon-url: url('../../icons/ps-status-icon.svg');
+}
+
+.gta-icon-ps-error {
+  --icon-url: url('../../icons/ps-error-icon.svg');
+}
+
+.gta-icon-gouwuche {
+  --icon-url: url('../../icons/gouwuche.svg');
+}
+
+.gta-history {
+  --icon-url: url('../../icons/gta-history.svg');
+}
+
+.gta-icon-help-airplane {
+  --icon-url: url('../../icons/gta-help-airplane.svg');
+}
+
+.gta-icon-help-bus {
+  --icon-url: url('../../icons/gta-help-bus.svg');
+}
+
+.gta-icon-help-gift {
+  --icon-url: url('../../icons/gta-help-gift.svg');
+}
+
+.gta-icon-help-hotel {
+  --icon-url: url('../../icons/gta-help-hotel.svg');
+}
+
+.gta-icon-help-order {
+  --icon-url: url('../../icons/gta-help-order.svg');
+}
+
+.gta-icon-help-refund {
+  --icon-url: url('../../icons/gta-help-refund.svg');
+}
+
+.gta-icon-help-paper {
+  --icon-url: url('../../icons/gta-help-paper.svg');
+}
+
+.gta-icon-help-ticket {
+  --icon-url: url('../../icons/gta-help-ticket.svg');
+}
+
+.gta-icon-help-train {
+  --icon-url: url('../../icons/gta-help-train.svg');
+}
+
+.gta-icon-help-travel {
+  --icon-url: url('../../icons/gta-help-travel.svg');
+}
+
+.gta-icon-help-user {
+  --icon-url: url('../../icons/gta-help-user.svg');
+}

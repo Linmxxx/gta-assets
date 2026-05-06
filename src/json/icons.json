@@ -142,6 +142,70 @@
       {
         "class": "gta-icon-close",
         "name": "close"
+      },
+      {
+        "class": "gta-icon-disable",
+        "name": "disable"
+      },
+      {
+        "class": "gta-icon-currency",
+        "name": "currency"
+      },
+      {
+        "class": "gta-icon-left-zuo",
+        "name": "left-zuo"
+      },
+      {
+        "class": "gta-icon-right-you",
+        "name": "right-you"
+      },
+      {
+        "class": "gta-icon-xiaojiantou",
+        "name": "xiaojiantou"
+      },
+      {
+        "class": "gta-icon-fangda",
+        "name": "fangda"
+      },
+      {
+        "class": "gta-icon-manyi",
+        "name": "manyi"
+      },
+      {
+        "class": "gta-icon-backtotop",
+        "name": "backtotop"
+      },
+      {
+        "class": "gta-history",
+        "name": "history"
+      },
+      {
+        "class": "gta-icon-home",
+        "name": "home"
+      },
+      {
+        "class": "gta-icon-search-web",
+        "name": "search-web"
+      },
+      {
+        "class": "gta-icon-ps-lock",
+        "name": "ps-lock-icon"
+      },
+      {
+        "class": "gta-icon-ps-status",
+        "name": "ps-status-icon"
+      },
+      {
+        "class": "gta-icon-ps-error",
+        "name": "ps-error-icon"
+      },
+      {
+        "class": "gta-icon-ps-progress",
+        "name": "ps-progress-icon"
+      },
+      {
+        "class": "gta-icon-gouwuche",
+        "name": "gouwuche"
       }
     ]
   },
@@ -212,6 +276,56 @@
       {
         "class": "gta-icon-review",
         "name": "我的评价"
+      }
+    ]
+  },
+  {
+    "key": "help-center-manage",
+    "title": "帮助中心",
+    "items": [
+      {
+        "class": "gta-icon-help-airplane",
+        "name": "飞机"
+      },
+      {
+        "class": "gta-icon-help-bus",
+        "name": "巴士"
+      },
+      {
+        "class": "gta-icon-help-gift",
+        "name": "礼物包"
+      },
+      {
+        "class": "gta-icon-help-hotel",
+        "name": "酒店"
+      },
+      {
+        "class": "gta-icon-help-order",
+        "name": "订单"
+      },
+      {
+        "class": "gta-icon-help-refund",
+        "name": "退款"
+      },
+      {
+        "class": "gta-icon-help-paper",
+        "name": "收据"
+      },
+      {
+        "class": "gta-icon-help-ticket",
+        "name": "优惠码"
+      },
+      {
+        "class": "gta-icon-help-train",
+        "name": "火车"
+      },
+      {
+        "class": "gta-icon-help-travel",
+        "name": "旅途中"
+      },
+      {
+        "class": "gta-icon-help-user",
+        "name": "个人账户"
       }
     ]
   }
